@@ -87,6 +87,6 @@ Funciona em tablets com Android 7 ou mais novo.
 
 <div align="center">
 
-Versão 1.14
+Versão 1.17
 
 </div>
