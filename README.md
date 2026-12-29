@@ -36,6 +36,8 @@ Bebê, criança, adolescente e adulto: a vida toda leva uns 20 dias, e os adulto
 | **Brincar** de sete jogos | **Pintar o dinossauro**, que sai passeando colorido | **Jogar com ele** pedra, papel e tesoura |
 | <img src="imagens/quartinho.png" alt="O quarto do dinossauro com janela, abajur e balão"> | <img src="imagens/lanterna.png" alt="Tudo escuro e uma lanterna iluminando o dinossauro"> | <img src="imagens/visita.png" alt="Dois dinossauros jogando bola"> |
 | **Decorar o quartinho** com presentes | **Procurar no escuro** com a lanterna | **Receber a visita** do dinossauro de outro tablet |
+| <img src="imagens/hortinha.png" alt="Três canteiros com plantas e um rabanete pronto para colher"> | <img src="imagens/roupa.png" alt="Chuva na janela e três roupas coloridas para escolher"> | <img src="imagens/filhote.png" alt="O dinossauro joga bola com um cachorrinho"> |
+| **Plantar e regar** a comida dele na hortinha | **Vestir** conforme o tempo, e pintar a roupa | **Cuidar de um filhote** que aparece quando ele é adulto |
 
 Ele também estuda, dança, pede carinho, faz manha, rola na lama e reclama se acenderem a luz enquanto dorme.
 
@@ -43,9 +45,12 @@ Ele também estuda, dança, pede carinho, faz manha, rola na lama e reclama se a
 
 É ele quem pede, uma coisa por vez, e a criança cuida.
 
-- **De manhã:** espreguiçar, tomar café e escovar os dentes.
+- **De manhã:** espreguiçar, tomar café, escovar os dentes e escolher a roupa.
 - **À tarde:** lavar as mãos, lanchar e guardar os brinquedos do chão.
 - **Antes de dormir:** banho, pijama, dentes, uma historinha e apagar a luz.
+- **Depois de comer ou pintar:** limpar a mesa e guardar as tintas.
+
+Uma vez por dia, ele também pede uma ajuda de verdade em casa, como guardar os sapatos. As tarefas são escritas pelos adultos, e ele fala cada uma em voz alta.
 
 Se ninguém fizer, ele não fica doente por isso. Os adultos escolhem os horários e os passos.
 
@@ -75,7 +80,7 @@ Funciona em tablets com Android 7 ou mais novo.
 
 ## Para os adultos
 
-- **Ajustes:** segure a engrenagem no canto de cima por 3 segundos e responda à conta. Ali ficam a voz, os avisos, as rotinas, a hora de dormir e a pausa.
+- **Ajustes:** segure a engrenagem no canto de cima por 3 segundos e responda à conta. Ali ficam a voz, os avisos, as rotinas, as tarefas do ajudante, a hora de dormir e a pausa.
 - **Os avisos não chegam?** Nas configurações de bateria do tablet, deixe o Bichinho sem restrição.
 - **A voz não sai?** Instale a voz em português nas configurações de texto para fala do tablet.
 - **Privacidade:** o app não tem permissão de internet. O que acontece no jogo fica só no aparelho. A câmera só é usada na visita, para ler o código, e nenhuma imagem é guardada.
