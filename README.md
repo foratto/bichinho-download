@@ -8,9 +8,9 @@
 
 [![Baixar para Android](https://img.shields.io/badge/Baixar_para_Android-ff6b5e?style=for-the-badge&logo=android&logoColor=white)](https://github.com/foratto/bichinho-download/raw/main/bichinho.apk)
 
-Grátis · Sem anúncios · Sem internet · Em português
+Grátis · Sem anúncios · Joga sem internet · Em português
 
-<img src="imagens/jogo.png" width="820" alt="O jogo: um aparelho vermelho com uma tela antiga, onde o dinossauro sorri">
+<img src="imagens/jogo.png" width="820" alt="O jogo: um aparelho vermelho com um dinossauro verde sorrindo na tela">
 
 </div>
 
@@ -32,12 +32,14 @@ Bebê, criança, adolescente e adulto: a vida toda leva uns 20 dias, e os adulto
 | **Escolher** menina, de laço, ou menino, de boné | **Descobrir** o que ele quer pelo desenho | **Dar comida**, água e um sorvete de vez em quando |
 | <img src="imagens/banho.png" alt="O dinossauro na banheira, com esponja e espuma"> | <img src="imagens/escovar.png" alt="O dinossauro de boca aberta e uma escova nos dentes"> | <img src="imagens/medico.png" alt="O dinossauro dodói, com termômetro, curativo e remédio"> |
 | **Dar banho** com esponja e espuma | **Escovar os dentes** dele com o dedo | **Ser o médico** quando ele fica dodói |
-| <img src="imagens/brincar.png" alt="Oito brincadeiras desenhadas"> | <img src="imagens/pintar.png" alt="O dinossauro pintado de várias cores"> | <img src="imagens/pedra-papel-tesoura.png" alt="O dinossauro jogando pedra, papel e tesoura"> |
+| <img src="imagens/brincar.png" alt="As brincadeiras, cada uma com o seu desenho"> | <img src="imagens/pintar.png" alt="O dinossauro pintado de amarelo, rosa e roxo"> | <img src="imagens/pedra-papel-tesoura.png" alt="O dinossauro jogando pedra, papel e tesoura"> |
 | **Brincar** de sete jogos | **Pintar o dinossauro**, que sai passeando colorido | **Jogar com ele** pedra, papel e tesoura |
 | <img src="imagens/quartinho.png" alt="O quarto do dinossauro com janela, abajur e balão"> | <img src="imagens/lanterna.png" alt="Tudo escuro e uma lanterna iluminando o dinossauro"> | <img src="imagens/visita.png" alt="Dois dinossauros jogando bola"> |
 | **Decorar o quartinho** com presentes | **Procurar no escuro** com a lanterna | **Receber a visita** do dinossauro de outro tablet |
-| <img src="imagens/hortinha.png" alt="Três canteiros com plantas e um rabanete pronto para colher"> | <img src="imagens/roupa.png" alt="Chuva na janela e três roupas coloridas para escolher"> | <img src="imagens/filhote.png" alt="O dinossauro joga bola com um cachorrinho"> |
+| <img src="imagens/hortinha.png" alt="Três canteiros com plantas e uma cenoura pronta para colher"> | <img src="imagens/roupa.png" alt="Chuva na janela e três roupas coloridas para escolher"> | <img src="imagens/filhote.png" alt="O dinossauro joga bola com um cachorrinho"> |
 | **Plantar e regar** a comida dele na hortinha | **Vestir** conforme o tempo, e pintar a roupa | **Cuidar de um filhote** que aparece quando ele é adulto |
+| <img src="imagens/armario.png" alt="O dinossauro de coroa e vestido de arco-íris, ao lado das gavetas de roupas"> | <img src="imagens/janela.png" alt="O quarto à noite, com chuva na janela"> | <img src="imagens/tarefa.png" alt="O dinossauro pede para guardar os sapatos"> |
+| **Abrir o armário** e combinar chapéus, roupas e vestidos | **Olhar pela janela**, que mostra o tempo e a hora do dia | **Ajudar em casa** com as tarefas do dia |
 
 Ele também estuda, dança, pede carinho, faz manha, rola na lama e reclama se acenderem a luz enquanto dorme.
 
@@ -50,9 +52,13 @@ Ele também estuda, dança, pede carinho, faz manha, rola na lama e reclama se a
 - **Antes de dormir:** banho, pijama, dentes, uma historinha e apagar a luz.
 - **Depois de comer ou pintar:** limpar a mesa e guardar as tintas.
 
-Uma vez por dia, ele também pede uma ajuda de verdade em casa, como guardar os sapatos. As tarefas são escritas pelos adultos, e ele fala cada uma em voz alta.
+Ele também pede ajuda de verdade em casa, como guardar os sapatos. Os adultos escrevem as tarefas e o horário de cada uma, e ele fala em voz alta.
 
 Se ninguém fizer, ele não fica doente por isso. Os adultos escolhem os horários e os passos.
+
+## O tempo lá fora
+
+A janela do quartinho mostra o dia, a tarde e a noite. Se um adulto escolher a cidade nos ajustes, ela mostra também o tempo que está fazendo lá, e a roupa do dia acompanha. Sem cidade ou sem internet, o tempo é inventado.
 
 ## Visita entre dois tablets
 
@@ -80,13 +86,15 @@ Funciona em tablets com Android 7 ou mais novo.
 
 ## Para os adultos
 
-- **Ajustes:** segure a engrenagem no canto de cima por 3 segundos e responda à conta. Ali ficam a voz, os avisos, as rotinas, as tarefas do ajudante, a hora de dormir e a pausa.
+- **Ajustes:** segure a engrenagem no canto de cima por 3 segundos e responda à conta. Ali ficam a voz, os avisos, as rotinas, as tarefas do ajudante, a cidade da janela, a hora de dormir e a pausa. Também dá para trocar as cores pela tela verde de antigamente.
 - **Os avisos não chegam?** Nas configurações de bateria do tablet, deixe o Bichinho sem restrição.
 - **A voz não sai?** Instale a voz em português nas configurações de texto para fala do tablet.
-- **Privacidade:** o app não tem permissão de internet. O que acontece no jogo fica só no aparelho. A câmera só é usada na visita, para ler o código, e nenhuma imagem é guardada.
+- **Privacidade:** o que acontece no jogo fica só no aparelho. A internet só é usada se um adulto escolher a cidade da janela: o app envia o nome procurado e a posição da cidade ao [Open-Meteo](https://open-meteo.com/), para receber a previsão. O GPS não é usado. A câmera só é usada na visita, para ler o código, e nenhuma imagem é guardada.
 
 <div align="center">
 
 Versão 1.17
+
+Previsão do tempo: [Open-Meteo](https://open-meteo.com/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Cidades: [GeoNames](https://www.geonames.org/)
 
 </div>
