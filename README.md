@@ -28,10 +28,28 @@ Toque no ovo até ele chocar. Depois, o jeito de cuidar decide quem ele vai ser.
 |:---:|:---:|:---:|
 | <img src="imagens/escolha.png" alt="Tela para escolher menina ou menino"> | <img src="imagens/fome.png" alt="O dinossauro pensando em comida"> | <img src="imagens/comer.png" alt="Nove comidas desenhadas"> |
 | **Escolher** menina, de laço, ou menino, de boné | **Descobrir** o que ele quer pelo desenho | **Dar comida**, água e um sorvete de vez em quando |
-| <img src="imagens/banho.png" alt="O dinossauro tomando banho"> | <img src="imagens/brincar.png" alt="Quatro jogos desenhados"> | <img src="imagens/pedra-papel-tesoura.png" alt="O dinossauro jogando pedra, papel e tesoura"> |
-| **Dar banho** depois da bagunça | **Brincar** de quatro jogos | **Jogar com ele** pedra, papel e tesoura |
+| <img src="imagens/banho.png" alt="O dinossauro na banheira, com esponja e espuma"> | <img src="imagens/escovar.png" alt="O dinossauro de boca aberta e uma escova nos dentes"> | <img src="imagens/medico.png" alt="O dinossauro dodói, com termômetro, curativo e remédio"> |
+| **Dar banho** com esponja e espuma | **Escovar os dentes** dele com o dedo | **Ser o médico** quando ele fica dodói |
+| <img src="imagens/brincar.png" alt="Oito brincadeiras desenhadas"> | <img src="imagens/pintar.png" alt="O dinossauro pintado de várias cores"> | <img src="imagens/pedra-papel-tesoura.png" alt="O dinossauro jogando pedra, papel e tesoura"> |
+| **Brincar** de sete jogos | **Pintar o dinossauro**, que sai passeando colorido | **Jogar com ele** pedra, papel e tesoura |
+| <img src="imagens/quartinho.png" alt="O quarto do dinossauro com janela, abajur e balão"> | <img src="imagens/lanterna.png" alt="Tudo escuro e uma lanterna iluminando o dinossauro"> | <img src="imagens/visita.png" alt="Dois dinossauros jogando bola"> |
+| **Decorar o quartinho** com presentes | **Procurar no escuro** com a lanterna | **Receber a visita** do dinossauro de outro tablet |
 
-Ele também estuda, dança, fica dodói, pede carinho, rola na lama e dorme à noite.
+Ele também estuda, dança, pede carinho, faz manha, rola na lama e reclama se acenderem a luz enquanto dorme.
+
+## Um dia com ele
+
+É ele quem pede, uma coisa por vez, e a criança cuida.
+
+- **De manhã:** espreguiçar, tomar café e escovar os dentes.
+- **À tarde:** lavar as mãos, lanchar e guardar os brinquedos do chão.
+- **Antes de dormir:** banho, pijama, dentes, uma historinha e apagar a luz.
+
+Se ninguém fizer, ele não fica doente por isso. Os adultos escolhem os horários e os passos.
+
+## Visita entre dois tablets
+
+Nos dois, toque em **Brincar** e depois em **Visita**. Coloque um tablet de frente para o outro, a uns 30 cm. Cada um lê o código do outro pela câmera, e os dinossauros se visitam. Não precisa de internet.
 
 ## Feito para quem ainda não lê
 
@@ -55,10 +73,10 @@ Funciona em tablets com Android 7 ou mais novo.
 
 ## Para os adultos
 
-- **Ajustes:** segure a engrenagem no canto de cima por 3 segundos e responda à conta. Ali ficam a voz, os avisos, a hora de dormir e a pausa.
+- **Ajustes:** segure a engrenagem no canto de cima por 3 segundos e responda à conta. Ali ficam a voz, os avisos, as rotinas, a hora de dormir e a pausa.
 - **Os avisos não chegam?** Nas configurações de bateria do tablet, deixe o Bichinho sem restrição.
 - **A voz não sai?** Instale a voz em português nas configurações de texto para fala do tablet.
-- **Privacidade:** o app não tem permissão de internet. O que acontece no jogo fica só no aparelho.
+- **Privacidade:** o app não tem permissão de internet. O que acontece no jogo fica só no aparelho. A câmera só é usada na visita, para ler o código, e nenhuma imagem é guardada.
 
 <div align="center">
 
