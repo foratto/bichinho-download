@@ -18,6 +18,8 @@ Grátis · Sem anúncios · Sem internet · Em português
 
 Toque no ovo até ele chocar. Depois, o jeito de cuidar decide quem ele vai ser. São quatro dinossauros adultos para descobrir, e a comida preferida conta muito.
 
+Bebê, criança, adolescente e adulto: a vida toda leva uns 20 dias, e os adultos podem deixar mais rápida ou mais lenta. Ele só muda de fase com alguém olhando, e cada fase vira uma foto no álbum.
+
 <div align="center">
 <img src="imagens/fases.png" width="820" alt="Fases do bichinho: ovo, bebê, criança, adolescente e as sombras de quatro dinossauros adultos">
 </div>
