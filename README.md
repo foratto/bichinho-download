@@ -101,7 +101,7 @@ Funciona em tablets com Android 7 ou mais novo.
 
 <div align="center">
 
-Versão 1.21
+Versão 1.22
 
 Criado por [foratto](https://github.com/foratto)
 
