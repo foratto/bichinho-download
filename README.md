@@ -4,7 +4,7 @@
 
 # Bichinho de bolso
 
-**Um dinossauro de estimação que mora no tablet, como nos chaveiros eletrônicos dos anos 90.**
+**Um bichinho de estimação que mora no tablet, como nos chaveiros eletrônicos dos anos 90.**
 
 [![Baixar para Android](https://img.shields.io/badge/Baixar_para_Android-ff6b5e?style=for-the-badge&logo=android&logoColor=white)](https://github.com/foratto/bichinho-download/raw/main/bichinho.apk)
 
@@ -14,11 +14,25 @@ Grátis · Sem anúncios · Joga sem internet · Em português
 
 </div>
 
+## Quem vai nascer do ovo?
+
+A criança escolhe pelo desenho: dinossauro, unicórnio, cachorrinho, gatinho, capivara, cabritinho, coelhinho ou ursinho.
+
+<div align="center">
+<img src="imagens/bichinhos.png" width="820" alt="Unicórnio, cachorrinho, gatinho, capivara, cabritinho, coelhinho e ursinho, bebês e adultos">
+</div>
+
+Cada um tem a sua comida preferida, as suas roupas e uma brincadeira só dele. O unicórnio pinta o arco-íris, a capivara equilibra laranjas na cabeça e o gatinho corre atrás do novelo.
+
+<div align="center">
+<img src="imagens/brincadeiras-novas.png" width="820" alt="O unicórnio com um arco-íris, a capivara com laranjas na cabeça e o gatinho com um novelo de lã">
+</div>
+
 ## Ele nasce, cresce e muda
 
-Toque no ovo até ele chocar. Depois, o jeito de cuidar decide quem ele vai ser. São quatro dinossauros adultos para descobrir, e a comida preferida conta muito.
+Toque no ovo até ele chocar. No dinossauro, o jeito de cuidar decide quem ele vai ser. São quatro adultos para descobrir, e a comida preferida conta muito.
 
-Bebê, criança, adolescente e adulto: a vida toda do dinossauro leva uns 20 dias. **Os pais ou responsáveis** podem deixar esse tempo mais curto ou mais longo nos ajustes. Ele só muda de fase com alguém olhando, e cada fase vira uma foto no álbum.
+Bebê, criança, adolescente e adulto: a vida toda do bichinho leva uns 20 dias. **Os pais ou responsáveis** podem deixar esse tempo mais curto ou mais longo nos ajustes. Ele só muda de fase com alguém olhando, e cada fase vira uma foto no álbum.
 
 <div align="center">
 <img src="imagens/fases.png" width="820" alt="Fases do bichinho: ovo, bebê, criança, adolescente e as sombras de quatro dinossauros adultos">
@@ -52,7 +66,7 @@ Ele também estuda, dança, pede carinho, faz manha, rola na lama e reclama se a
 - **Antes de dormir:** banho, pijama, dentes, uma historinha e apagar a luz.
 - **Depois de comer ou pintar:** limpar a mesa e guardar as tintas.
 
-Ele também pede ajuda de verdade em casa, como guardar os sapatos. **Os pais ou responsáveis** escrevem as tarefas e o horário de cada uma, e o dinossauro fala em voz alta.
+Ele também pede ajuda de verdade em casa, como guardar os sapatos. **Os pais ou responsáveis** escrevem as tarefas e o horário de cada uma, e o bichinho fala em voz alta.
 
 Se ninguém fizer, ele não fica doente por isso. **Os pais ou responsáveis** escolhem os horários e os passos.
 
@@ -68,7 +82,7 @@ Se **os pais ou responsáveis** escolherem a cidade nos ajustes, aparece também
 
 ## Visita entre dois tablets
 
-Nos dois, toque em **Brincar** e depois em **Visita**. Coloque um tablet de frente para o outro, a uns 30 cm. Cada um lê o código do outro pela câmera, e os dinossauros se visitam, com a roupa que estiverem usando. Não precisa de internet.
+Nos dois, toque em **Brincar** e depois em **Visita**. Coloque um tablet de frente para o outro, a uns 30 cm. Cada um lê o código do outro pela câmera, e os bichinhos se visitam, com a roupa que estiverem usando. Não precisa de internet.
 
 Com os dois tablets no mesmo Wi-Fi, cada criança joga no seu: jogo da memória e pedra, papel e tesoura, ao vivo. A dança, o abraço e o lanche aparecem nos dois. A visita também pode levar um presente da hortinha e rende uma foto para o álbum. Sem o Wi-Fi, a visita acontece do mesmo jeito, e o jogo faz a vez da outra criança.
 
@@ -101,7 +115,7 @@ Funciona em tablets com Android 7 ou mais novo.
 
 <div align="center">
 
-Versão 1.22
+Versão 1.24
 
 Criado por [foratto](https://github.com/foratto)
 
