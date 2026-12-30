@@ -95,7 +95,7 @@ Funciona em tablets com Android 7 ou mais novo.
 
 <div align="center">
 
-Versão 1.20
+Versão 1.21
 
 Previsão do tempo: [Open-Meteo](https://open-meteo.com/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Cidades: [GeoNames](https://www.geonames.org/)
 
