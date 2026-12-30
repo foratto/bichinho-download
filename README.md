@@ -58,7 +58,13 @@ Se ninguém fizer, ele não fica doente por isso. **Os pais ou responsáveis** e
 
 ## O tempo lá fora
 
-A janela do quartinho mostra o dia, a tarde e a noite. Se **os pais ou responsáveis** escolherem a cidade nos ajustes, ela mostra também o tempo que está fazendo lá, e a roupa do dia acompanha. Sem cidade ou sem internet, o tempo é inventado.
+O vale em volta do jogo muda com o dia: sol, pôr do sol, lua e estrelas. O quarto, a hortinha e a janela acompanham.
+
+<div align="center">
+<img src="imagens/tempo.png" width="820" alt="O jogo em quatro momentos: pôr do sol, noite com lua, chuva e neve">
+</div>
+
+Se **os pais ou responsáveis** escolherem a cidade nos ajustes, aparece também o tempo que está fazendo lá, como chuva ou nuvens, e a roupa do dia acompanha. Sem cidade ou sem internet, o tempo é inventado.
 
 ## Visita entre dois tablets
 
@@ -88,10 +94,10 @@ Funciona em tablets com Android 7 ou mais novo.
 
 ## Para os pais ou responsáveis
 
-- **Ajustes:** segure a engrenagem no canto de cima por 3 segundos e responda à conta. Ali ficam a voz, os avisos, as rotinas, as tarefas do ajudante, a cidade da janela, a hora de dormir e a pausa. Também dá para trocar as cores pela tela verde de antigamente.
+- **Ajustes:** segure a engrenagem no canto de cima por 3 segundos e responda à conta. Ali ficam a voz, os avisos, as rotinas, as tarefas do ajudante, a cidade do tempo, a hora de dormir e a pausa. Também dá para trocar as cores pela tela verde de antigamente.
 - **Os avisos não chegam?** Nas configurações de bateria do tablet, deixe o Bichinho sem restrição.
 - **A voz não sai?** Instale a voz em português nas configurações de texto para fala do tablet.
-- **Privacidade:** o que acontece no jogo fica só no aparelho. A internet só é usada se os pais ou responsáveis escolherem a cidade da janela: o app envia o nome procurado e a posição da cidade ao [Open-Meteo](https://open-meteo.com/), para receber a previsão. O GPS não é usado. Na visita, os dois tablets conversam direto um com o outro pelo Wi-Fi, sem passar pela internet. A câmera só é usada na visita, para ler o código, e nenhuma imagem é guardada.
+- **Privacidade:** o que acontece no jogo fica só no aparelho. A internet só é usada se os pais ou responsáveis escolherem a cidade: o app envia o nome procurado e a posição da cidade ao [Open-Meteo](https://open-meteo.com/), para receber a previsão. O GPS não é usado. Na visita, os dois tablets conversam direto um com o outro pelo Wi-Fi, sem passar pela internet. A câmera só é usada na visita, para ler o código, e nenhuma imagem é guardada.
 
 <div align="center">
 
