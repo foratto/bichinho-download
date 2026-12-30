@@ -10,6 +10,14 @@
 
 Grátis · Sem anúncios · Joga sem internet · Em português
 
+---
+
+**Versão de TESTE:** instala um segundo app, ao lado do jogo, sem mexer no bichinho que já existe.
+
+[![Baixar o Bichinho TESTE](https://img.shields.io/badge/Baixar_o_Bichinho_TESTE-2a69b3?style=for-the-badge&logo=android&logoColor=white)](https://github.com/foratto/bichinho-download/raw/claude/project-thread-rjf741/bichinho-teste.apk)
+
+---
+
 <img src="imagens/jogo.png" width="820" alt="O jogo: um aparelho vermelho com um dinossauro verde sorrindo na tela">
 
 </div>
