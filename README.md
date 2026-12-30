@@ -18,7 +18,7 @@ Grátis · Sem anúncios · Joga sem internet · Em português
 
 Toque no ovo até ele chocar. Depois, o jeito de cuidar decide quem ele vai ser. São quatro dinossauros adultos para descobrir, e a comida preferida conta muito.
 
-Bebê, criança, adolescente e adulto: a vida toda do dinossauro leva uns 20 dias. **Os pais da criança** podem deixar esse tempo mais curto ou mais longo nos ajustes. Ele só muda de fase com alguém olhando, e cada fase vira uma foto no álbum.
+Bebê, criança, adolescente e adulto: a vida toda do dinossauro leva uns 20 dias. **Os pais ou responsáveis** podem deixar esse tempo mais curto ou mais longo nos ajustes. Ele só muda de fase com alguém olhando, e cada fase vira uma foto no álbum.
 
 <div align="center">
 <img src="imagens/fases.png" width="820" alt="Fases do bichinho: ovo, bebê, criança, adolescente e as sombras de quatro dinossauros adultos">
@@ -52,13 +52,13 @@ Ele também estuda, dança, pede carinho, faz manha, rola na lama e reclama se a
 - **Antes de dormir:** banho, pijama, dentes, uma historinha e apagar a luz.
 - **Depois de comer ou pintar:** limpar a mesa e guardar as tintas.
 
-Ele também pede ajuda de verdade em casa, como guardar os sapatos. **Os pais** escrevem as tarefas e o horário de cada uma, e o dinossauro fala em voz alta.
+Ele também pede ajuda de verdade em casa, como guardar os sapatos. **Os pais ou responsáveis** escrevem as tarefas e o horário de cada uma, e o dinossauro fala em voz alta.
 
-Se ninguém fizer, ele não fica doente por isso. **Os pais** escolhem os horários e os passos.
+Se ninguém fizer, ele não fica doente por isso. **Os pais ou responsáveis** escolhem os horários e os passos.
 
 ## O tempo lá fora
 
-A janela do quartinho mostra o dia, a tarde e a noite. Se **os pais** escolherem a cidade nos ajustes, ela mostra também o tempo que está fazendo lá, e a roupa do dia acompanha. Sem cidade ou sem internet, o tempo é inventado.
+A janela do quartinho mostra o dia, a tarde e a noite. Se **os pais ou responsáveis** escolherem a cidade nos ajustes, ela mostra também o tempo que está fazendo lá, e a roupa do dia acompanha. Sem cidade ou sem internet, o tempo é inventado.
 
 ## Visita entre dois tablets
 
@@ -86,12 +86,12 @@ Funciona em tablets com Android 7 ou mais novo.
 > [!IMPORTANT]
 > Para atualizar, baixe pelo mesmo link e instale por cima. Desinstalar apaga o bichinho.
 
-## Para os pais
+## Para os pais ou responsáveis
 
 - **Ajustes:** segure a engrenagem no canto de cima por 3 segundos e responda à conta. Ali ficam a voz, os avisos, as rotinas, as tarefas do ajudante, a cidade da janela, a hora de dormir e a pausa. Também dá para trocar as cores pela tela verde de antigamente.
 - **Os avisos não chegam?** Nas configurações de bateria do tablet, deixe o Bichinho sem restrição.
 - **A voz não sai?** Instale a voz em português nas configurações de texto para fala do tablet.
-- **Privacidade:** o que acontece no jogo fica só no aparelho. A internet só é usada se os pais escolherem a cidade da janela: o app envia o nome procurado e a posição da cidade ao [Open-Meteo](https://open-meteo.com/), para receber a previsão. O GPS não é usado. Na visita, os dois tablets conversam direto um com o outro pelo Wi-Fi, sem passar pela internet. A câmera só é usada na visita, para ler o código, e nenhuma imagem é guardada.
+- **Privacidade:** o que acontece no jogo fica só no aparelho. A internet só é usada se os pais ou responsáveis escolherem a cidade da janela: o app envia o nome procurado e a posição da cidade ao [Open-Meteo](https://open-meteo.com/), para receber a previsão. O GPS não é usado. Na visita, os dois tablets conversam direto um com o outro pelo Wi-Fi, sem passar pela internet. A câmera só é usada na visita, para ler o código, e nenhuma imagem é guardada.
 
 <div align="center">
 
