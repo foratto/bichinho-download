@@ -10,14 +10,6 @@
 
 Grátis · Sem anúncios · Joga sem internet · Em português
 
----
-
-**Versão de TESTE:** instala um segundo app, ao lado do jogo, sem mexer no bichinho que já existe.
-
-[![Baixar o Bichinho TESTE](https://img.shields.io/badge/Baixar_o_Bichinho_TESTE-2a69b3?style=for-the-badge&logo=android&logoColor=white)](https://github.com/foratto/bichinho-download/raw/claude/project-thread-rjf741/bichinho-teste.apk)
-
----
-
 <img src="imagens/jogo.png" width="820" alt="O jogo: um aparelho vermelho com um dinossauro verde sorrindo na tela">
 
 </div>
@@ -42,7 +34,7 @@ Bebê, criança, adolescente e adulto: a vida toda leva uns 20 dias, e os adulto
 | **Dar banho** com esponja e espuma | **Escovar os dentes** dele com o dedo | **Ser o médico** quando ele fica dodói |
 | <img src="imagens/brincar.png" alt="As brincadeiras, cada uma com o seu desenho"> | <img src="imagens/pintar.png" alt="O dinossauro pintado de amarelo, rosa e roxo"> | <img src="imagens/pedra-papel-tesoura.png" alt="O dinossauro jogando pedra, papel e tesoura"> |
 | **Brincar** de sete jogos | **Pintar o dinossauro**, que sai passeando colorido | **Jogar com ele** pedra, papel e tesoura |
-| <img src="imagens/quartinho.png" alt="O quarto do dinossauro com janela, abajur e balão"> | <img src="imagens/lanterna.png" alt="Tudo escuro e uma lanterna iluminando o dinossauro"> | <img src="imagens/visita.png" alt="Dois dinossauros jogando bola"> |
+| <img src="imagens/quartinho.png" alt="O quarto do dinossauro com janela, abajur e balão"> | <img src="imagens/lanterna.png" alt="Tudo escuro e uma lanterna iluminando o dinossauro"> | <img src="imagens/visita.png" alt="Dois dinossauros fantasiados, com os desenhos das brincadeiras e um prato de biscoitos"> |
 | **Decorar o quartinho** com presentes | **Procurar no escuro** com a lanterna | **Receber a visita** do dinossauro de outro tablet |
 | <img src="imagens/hortinha.png" alt="Três canteiros com plantas e uma cenoura pronta para colher"> | <img src="imagens/roupa.png" alt="Chuva na janela e três roupas coloridas para escolher"> | <img src="imagens/filhote.png" alt="O dinossauro joga bola com um cachorrinho"> |
 | **Plantar e regar** a comida dele na hortinha | **Vestir** conforme o tempo, e pintar a roupa | **Cuidar de um filhote** que aparece quando ele é adulto |
@@ -70,7 +62,9 @@ A janela do quartinho mostra o dia, a tarde e a noite. Se um adulto escolher a c
 
 ## Visita entre dois tablets
 
-Nos dois, toque em **Brincar** e depois em **Visita**. Coloque um tablet de frente para o outro, a uns 30 cm. Cada um lê o código do outro pela câmera, e os dinossauros se visitam. Não precisa de internet.
+Nos dois, toque em **Brincar** e depois em **Visita**. Coloque um tablet de frente para o outro, a uns 30 cm. Cada um lê o código do outro pela câmera, e os dinossauros se visitam, com a roupa que estiverem usando. Não precisa de internet.
+
+Com os dois tablets no mesmo Wi-Fi, cada criança joga no seu: jogo da memória e pedra, papel e tesoura, ao vivo. A dança, o abraço e o lanche aparecem nos dois. A visita também pode levar um presente da hortinha e rende uma foto para o álbum. Sem o Wi-Fi, a visita acontece do mesmo jeito, e o jogo faz a vez da outra criança.
 
 ## Feito para quem ainda não lê
 
@@ -97,7 +91,7 @@ Funciona em tablets com Android 7 ou mais novo.
 - **Ajustes:** segure a engrenagem no canto de cima por 3 segundos e responda à conta. Ali ficam a voz, os avisos, as rotinas, as tarefas do ajudante, a cidade da janela, a hora de dormir e a pausa. Também dá para trocar as cores pela tela verde de antigamente.
 - **Os avisos não chegam?** Nas configurações de bateria do tablet, deixe o Bichinho sem restrição.
 - **A voz não sai?** Instale a voz em português nas configurações de texto para fala do tablet.
-- **Privacidade:** o que acontece no jogo fica só no aparelho. A internet só é usada se um adulto escolher a cidade da janela: o app envia o nome procurado e a posição da cidade ao [Open-Meteo](https://open-meteo.com/), para receber a previsão. O GPS não é usado. A câmera só é usada na visita, para ler o código, e nenhuma imagem é guardada.
+- **Privacidade:** o que acontece no jogo fica só no aparelho. A internet só é usada se um adulto escolher a cidade da janela: o app envia o nome procurado e a posição da cidade ao [Open-Meteo](https://open-meteo.com/), para receber a previsão. O GPS não é usado. Na visita, os dois tablets conversam direto um com o outro pelo Wi-Fi, sem passar pela internet. A câmera só é usada na visita, para ler o código, e nenhuma imagem é guardada.
 
 <div align="center">
 
