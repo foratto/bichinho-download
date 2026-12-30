@@ -97,6 +97,8 @@ Funciona em tablets com Android 7 ou mais novo.
 
 Versão 1.21
 
+Criado por [foratto](https://github.com/foratto)
+
 Previsão do tempo: [Open-Meteo](https://open-meteo.com/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Cidades: [GeoNames](https://www.geonames.org/)
 
 </div>
