@@ -38,6 +38,12 @@ Bebê, criança, adolescente e adulto: a vida toda do bichinho leva uns 20 dias.
 <img src="imagens/fases.png" width="820" alt="Fases do bichinho: ovo, bebê, criança, adolescente e as sombras de quatro dinossauros adultos">
 </div>
 
+Cada vez que ele cresce, tem **festa de aniversário**: cantar parabéns, soprar as velinhas, comer o bolo e abrir um presente só daquela idade.
+
+<div align="center">
+<img src="imagens/festa.png" width="820" alt="O unicórnio e o gatinho de chapéu de festa, com bolo e velas, e um dinossauro que ganhou um castelo">
+</div>
+
 ## O que dá para fazer
 
 | | | |
