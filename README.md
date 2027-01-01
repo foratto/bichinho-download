@@ -108,6 +108,22 @@ Nos dois, toque em **Brincar** e depois em **Visita**. Coloque um tablet de fren
 
 Com os dois tablets no mesmo Wi-Fi, cada criança joga no seu: jogo da memória e pedra, papel e tesoura, ao vivo. A dança, o abraço e o lanche aparecem nos dois. A visita também pode levar um presente da despensa e rende uma foto para o álbum. Sem o Wi-Fi, a visita acontece do mesmo jeito, e o jogo faz a vez da outra criança.
 
+## Telefone entre os bichinhos
+
+Um bichinho liga para o outro, e as crianças conversam como se fossem eles. Quem quer falar segura o botão, como num rádio, e a voz chega do outro lado fininha ou grossa, conforme o bichinho.
+
+<div align="center">
+<img src="imagens/telefone.png" width="820" alt="À esquerda, o dinossauro Kika está ligando, com um botão verde e um vermelho. À direita, o dinossauro fala e a gatinha ouve">
+</div>
+
+O telefone vem desligado. Para usar, **os pais ou responsáveis** fazem isto nos dois tablets, no mesmo Wi-Fi:
+
+1. Em "Para os pais", liguem o **Telefone dos bichinhos** e permitam o microfone.
+2. Façam uma visita ao vivo, com um tablet de frente para o outro. Assim, cada um entra na agenda do outro.
+3. Toquem em **Ligar** e escolham o bichinho.
+
+Só quem está na agenda consegue ligar, e dá para tirar alguém de lá quando quiser. O telefone toca com o jogo aberto e o bichinho acordado.
+
 ## Feito para quem ainda não lê
 
 - **Ele fala.** Tudo é dito em voz alta, com a voz do próprio tablet.
@@ -133,7 +149,7 @@ Funciona em tablets com Android 7 ou mais novo.
 - **Ajustes:** segure a engrenagem no canto de cima por 3 segundos e responda à conta. Ali ficam a voz, os avisos, as rotinas, as tarefas do ajudante, a cidade do tempo, a hora de dormir e a pausa. Também dá para trocar as cores pela tela verde de antigamente.
 - **Os avisos não chegam?** Nas configurações de bateria do tablet, deixe o Bichinho sem restrição.
 - **A voz não sai?** Instale a voz em português nas configurações de texto para fala do tablet.
-- **Privacidade:** o que acontece no jogo fica só no aparelho. A internet só é usada para duas coisas. Para saber se há versão nova e baixá-la, o app consulta esta página do GitHub, sem enviar nada do jogo. E, se os pais ou responsáveis escolherem a cidade, envia o nome procurado e a posição da cidade ao [Open-Meteo](https://open-meteo.com/), para receber a previsão. O GPS não é usado. Na visita, os dois tablets conversam direto um com o outro pelo Wi-Fi, sem passar pela internet. A câmera só é usada na visita, para ler o código, e nenhuma imagem é guardada.
+- **Privacidade:** o que acontece no jogo fica só no aparelho. A internet só é usada para duas coisas. Para saber se há versão nova e baixá-la, o app consulta esta página do GitHub, sem enviar nada do jogo. E, se os pais ou responsáveis escolherem a cidade, envia o nome procurado e a posição da cidade ao [Open-Meteo](https://open-meteo.com/), para receber a previsão. O GPS não é usado. Na visita, os dois tablets conversam direto um com o outro pelo Wi-Fi, sem passar pela internet. A câmera só é usada na visita, para ler o código, e nenhuma imagem é guardada. O microfone só é usado no telefone, enquanto a criança segura o botão: a voz vai cifrada de um tablet para o outro, pelo Wi-Fi, e não é gravada.
 
 <div align="center">
 
