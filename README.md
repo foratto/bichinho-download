@@ -153,7 +153,7 @@ Funciona em tablets com Android 7 ou mais novo.
 
 <div align="center">
 
-Versão 1.30
+Versão 1.31
 
 Criado por [foratto](https://github.com/foratto)
 
