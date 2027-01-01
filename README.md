@@ -126,14 +126,14 @@ Para quem já lê, há um modo com números e contas.
 Funciona em tablets com Android 7 ou mais novo.
 
 > [!IMPORTANT]
-> Para atualizar, baixe pelo mesmo link e instale por cima. Desinstalar apaga o bichinho.
+> Quando há versão nova, aparece um pontinho laranja na engrenagem: abra "Para os pais" e toque em **Atualizar agora**. Se o seu app ainda não tem esse botão (versão 1.27 ou anterior), baixe pelo mesmo link e instale por cima. Desinstalar apaga o bichinho.
 
 ## Para os pais ou responsáveis
 
 - **Ajustes:** segure a engrenagem no canto de cima por 3 segundos e responda à conta. Ali ficam a voz, os avisos, as rotinas, as tarefas do ajudante, a cidade do tempo, a hora de dormir e a pausa. Também dá para trocar as cores pela tela verde de antigamente.
 - **Os avisos não chegam?** Nas configurações de bateria do tablet, deixe o Bichinho sem restrição.
 - **A voz não sai?** Instale a voz em português nas configurações de texto para fala do tablet.
-- **Privacidade:** o que acontece no jogo fica só no aparelho. A internet só é usada se os pais ou responsáveis escolherem a cidade: o app envia o nome procurado e a posição da cidade ao [Open-Meteo](https://open-meteo.com/), para receber a previsão. O GPS não é usado. Na visita, os dois tablets conversam direto um com o outro pelo Wi-Fi, sem passar pela internet. A câmera só é usada na visita, para ler o código, e nenhuma imagem é guardada.
+- **Privacidade:** o que acontece no jogo fica só no aparelho. A internet só é usada para duas coisas. Para saber se há versão nova e baixá-la, o app consulta esta página do GitHub, sem enviar nada do jogo. E, se os pais ou responsáveis escolherem a cidade, envia o nome procurado e a posição da cidade ao [Open-Meteo](https://open-meteo.com/), para receber a previsão. O GPS não é usado. Na visita, os dois tablets conversam direto um com o outro pelo Wi-Fi, sem passar pela internet. A câmera só é usada na visita, para ler o código, e nenhuma imagem é guardada.
 
 <div align="center">
 
