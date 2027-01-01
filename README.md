@@ -44,6 +44,16 @@ Cada vez que ele cresce, tem **festa de aniversário**: cantar parabéns, soprar
 <img src="imagens/festa.png" width="820" alt="O unicórnio e o gatinho de chapéu de festa, com bolo e velas, e um dinossauro que ganhou um castelo">
 </div>
 
+## Datas comemorativas e aniversário
+
+O vale e o quartinho se enfeitam sozinhos no Ano-Novo, no Carnaval, na Páscoa, no Dia das Mães, nas festas juninas, no Dia dos Pais, no Dia das Crianças, no Halloween e no Natal, pelo calendário do tablet.
+
+<div align="center">
+<img src="imagens/datas.png" width="820" alt="O vale e o quartinho enfeitados em oito datas comemorativas">
+</div>
+
+**Os pais ou responsáveis** podem marcar o nome e a data de nascimento das crianças nos ajustes. No dia, o nome aparece em bandeirinhas no cenário, e o bichinho faz uma festa com parabéns, bolo e uma velinha por ano, até os 6 anos. O jogo não envia os nomes nem as datas para ninguém.
+
 ## O que dá para fazer
 
 | | | |
@@ -62,6 +72,12 @@ Cada vez que ele cresce, tem **festa de aniversário**: cantar parabéns, soprar
 | **Abrir o armário** e combinar chapéus, roupas e vestidos | **Olhar pela janela**, que mostra o tempo e a hora do dia | **Ajudar em casa** com as tarefas do dia |
 
 Ele também estuda, dança, pede carinho, faz manha, rola na lama e reclama se acenderem a luz enquanto dorme.
+
+O que a criança colhe na hortinha vai para a **despensa**, e nada estraga. Ela toca na comida e escolhe: dar para o bichinho ou levar na visita.
+
+<div align="center">
+<img src="imagens/despensa.png" width="820" alt="A despensa com cenouras, milhos e maçãs nas prateleiras, e a escolha entre dar ao bichinho ou levar na visita">
+</div>
 
 ## Um dia com ele
 
@@ -90,7 +106,7 @@ Se **os pais ou responsáveis** escolherem a cidade nos ajustes, aparece também
 
 Nos dois, toque em **Brincar** e depois em **Visita**. Coloque um tablet de frente para o outro, a uns 30 cm. Cada um lê o código do outro pela câmera, e os bichinhos se visitam, com a roupa que estiverem usando. Não precisa de internet.
 
-Com os dois tablets no mesmo Wi-Fi, cada criança joga no seu: jogo da memória e pedra, papel e tesoura, ao vivo. A dança, o abraço e o lanche aparecem nos dois. A visita também pode levar um presente da hortinha e rende uma foto para o álbum. Sem o Wi-Fi, a visita acontece do mesmo jeito, e o jogo faz a vez da outra criança.
+Com os dois tablets no mesmo Wi-Fi, cada criança joga no seu: jogo da memória e pedra, papel e tesoura, ao vivo. A dança, o abraço e o lanche aparecem nos dois. A visita também pode levar um presente da despensa e rende uma foto para o álbum. Sem o Wi-Fi, a visita acontece do mesmo jeito, e o jogo faz a vez da outra criança.
 
 ## Feito para quem ainda não lê
 
